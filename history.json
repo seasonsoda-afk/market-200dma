@@ -1,8 +1,8 @@
 {
   "version": 1,
   "start_date": "2000-01-03",
-  "end_date": "2026-12-23",
-  "updated_at_utc": "2026-12-23T21:15:18.454658+00:00",
+  "end_date": "2026-12-24",
+  "updated_at_utc": "2026-12-24T21:15:25.269861+00:00",
   "sources": {
     "sp500": "Yahoo Finance ^GSPC",
     "nasdaq100": "Yahoo Finance ^NDX",
@@ -40711,6 +40711,12 @@
       "date": "2026-12-23",
       "sp500_close": 7378.439941,
       "nasdaq100_close": 27865.042969,
+      "dff": 4.14
+    },
+    {
+      "date": "2026-12-24",
+      "sp500_close": 7430.930176,
+      "nasdaq100_close": 28003.511719,
       "dff": 4.14
     }
   ]
